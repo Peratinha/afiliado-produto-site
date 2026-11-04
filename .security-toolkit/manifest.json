@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/soumatheusgomes/vibe-coding-toolkit",
+  "revision": "21b71b68679c11184f49c23168852014bf6dde8b",
+  "scope": "portable-security-review",
+  "installed_files": [
+    "LICENSE",
+    "docs/prompts/13-security-review.md",
+    "docs/prompts/16-security-audit.md",
+    "docs/08-security-audit.md",
+    "docs/tools/20-security-review.md",
+    "templates/security-review.md.template",
+    "README.md",
+    "manifest.json"
+  ],
+  "installed_on": "2026-11-04"
+}
